@@ -174,7 +174,7 @@ The output alternates between HIGH and LOW voltage levels. The capacitor voltage
 ## 11. RESULT
 
 Thus, the astable multivibrator circuit was designed and simulated using LTspice. A continuous square wave output was obtained, and the theoretical frequency, time period and duty cycle were calculated successfully.
-<img width="1918" height="913" alt="image" src="https://github.com/user-attachments/assets/60c292e4-9011-4eff-bfb3-51d5729fd6be" />
+[<img width="1918" height="913" alt="image" src="https://github.com/user-attachments/assets/60c292e4-9011-4eff-bfb3-51d5729fd6be" />](https://github.com/dhanush3906/-SIMULATION-OF-ASTABLE-MULTIVIBRATOR-USING-LTspice/tree/main)
 
 
 
